@@ -1,0 +1,170 @@
+       <!DOCTYPE html>
+<html lang ="en">
+    <head>
+        <meta charset="UTF-8"
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1.0"> 
+<title> CODING WEBSITE </title> 
+
+<link rel="stylesheet" href="sty.css">
+ </head>
+ <body>
+       <header> 
+            <h1>
+
+<a href="CODING WEBSITE.html" class="bright" > HOME</a>
+                <b> WHAT IS HTML? </b>  
+            </h1>
+             </header> 
+          
+<p>  HTML simply means HyperTextMarkupLanguage, </p>
+<p> it is used for creating website,apps and more</p>
+<P> It is not a programming Language;it is markup Language and it is used to describe structure</P>
+   
+
+
+<b>HTML:</b>The Basics - Tags and Structure                           
+The core concept in HTML is the tag. 
+What are HTML Tags? 
+●  HTML tags are keywords enclosed in angle brackets, like  <tagname>. 
+● Most HTML tags come in pairs: an opening tag and a closing tag. 
+○ The opening tag marks the beginning of an element. 
+○ The closing tag marks the end of an element and includes a forward slash 
+before the tag name (e.g., </tagname>). 
+● Some tags are self-closing or "empty" tags, meaning they don't have a closing tag 
+because they don't enclose content (e.g., <img> for images, <br> for line breaks). 
+Example of a Tag Pair: 
+</head>
+
+HTML 
+<p>This is a paragraph of text.</p> 
+Here: 
+● <p> is the opening tag for a paragraph. 
+● </p> is the closing tag for a paragraph. 
+● This is a paragraph of text. is the content of the paragraph element. 
+Common HTML Tags (and what they do): 
+Here's a quick introduction to some of the most fundamental HTML tags you'll encounter: 
+● <h1> to <h6> (Headings): Used for defining headings of different levels. <h1> is the 
+most important (largest) heading, and <h6> is the least important (smallest). 
+    <img src="picture/images (1).jpeg" alt="">
+● HTML 
+<h1>Main Title</h1> 
+<h2>Subtitle</h2> 
+<h3>Section Heading</h3> 
+● <p> (Paragraph): Used for general text paragraphs. 
+● HTML 
+<p>This is a simple paragraph.</p> 
+<p>This is another paragraph.</p>  
+● <a> (Anchor - for Links): Used to create hyperlinks to other web pages or 
+resources. It uses the href attribute to specify the destination. 
+● HTML 
+<a href="https://www.google.com"><b>Visit Google</b></a> 
+●  
+●  
+● <img> (Image): Used to embed images. It's a self-closing tag and uses the src 
+attribute to specify the image file path and the alt attribute for alternative text 
+(important for accessibility). 
+● HTML 
+<img src="my-image.jpg" alt="A descriptive image of something"> 
+●  
+●  
+● <ul> (Unordered List) and <li> (List Item): Used to create bullet-point lists. 
+● HTML 
+<ul> 
+<li>First item</li> 
+<li>Second item</li> 
+<li>Third item</li> 
+</ul> 
+●  
+●  
+● <ol> (Ordered List) and <li> (List Item): Used to create numbered lists. 
+● HTML 
+<ol> 
+<li>First step</li> 
+<li>Second step</li> 
+<li>Third step</li> 
+</ol> 
+●  
+●  
+● <strong> (Strong Importance): Used to give text strong importance, typically 
+rendered as bold. 
+● HTML 
+<p>This is a <strong>very important</strong> point.</p> 
+●  
+●  
+● <em> (Emphasis): Used to emphasize text, typically rendered as italic. 
+● HTML 
+<p>I *really* love learning <em>HTML</em>!</p> 
+●  
+●  
+HTML Page Structure (The Boilerplate) 
+Every well-formed HTML document follows a basic, standard structure. This is often called 
+the "HTML boilerplate." 
+HTML 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>My First Web Page</title> 
+</head> 
+<body> 
+<h1>Welcome to My Website</h1> 
+<p>This is some content on my page.</p> 
+</body> 
+</html> 
+Let's break down this essential structure: 
+1. <!DOCTYPE html>: 
+○ This is the document type declaration. It tells the web browser which 
+version of HTML the page is written in (in this case, HTML5, the latest 
+standard). It's crucial for ensuring browsers render your page correctly. 
+2. <html lang="en">: 
+○ This is the root element of every HTML page. All other HTML elements are 
+nested inside it. 
+○ The lang="en" attribute specifies the primary language of the document 
+(English in this case). This is important for accessibility and search engine 
+optimization. 
+3. <head>: 
+○ This section contains meta-information about the HTML document that is 
+not displayed directly on the web page. This includes: 
+■ <meta charset="UTF-8">: Specifies the character encoding for 
+the document, ensuring that text is displayed correctly across different 
+languages and symbols. UTF-8 is the universally recommended 
+encoding. 
+■ <meta name="viewport" content="width=device-width, 
+initial-scale=1.0">: This is crucial for responsive web design. 
+It tells browsers how to control the page's dimensions and scaling, 
+especially on mobile devices. 
+■ <title>My First Web Page</title>: This defines the title that 
+appears in the browser tab or window title bar. It's also what appears 
+in search engine results. 
+■ Other things that might go in <head>: links to CSS stylesheets 
+(<link>), JavaScript files (<script>), and other meta tags for SEO 
+or social media. 
+4. <body>: 
+○ This is where all the visible content of your web page goes. Everything you 
+see on a website – text, images, videos, buttons, forms – is placed within the 
+<body> tags. 
+Nesting HTML Elements 
+HTML elements can be nested inside one another. This is how you create complex layouts 
+and structures. 
+Example of Nesting: 
+HTML 
+<p>This paragraph contains a <strong>bold word</strong> and an <em>italic 
+word</em>.</p> 
+<ul> 
+<li>Item One</li> 
+<li>Item Two with a <a href="#">link inside</a></li> 
+</ul> 
+Here: 
+● The <strong> tag is nested inside the <p> tag. 
+● The <em> tag is nested inside the <p> tag. 
+● The <li> tags are nested inside the <ul> tag. 
+● The <a> tag is nested inside an <li> tag, which is nested inside a <ul> tag. 
+Understanding tags and this basic structure is your starting point for building any web page. 
+As you progress, you'll learn about more tags, attributes (additional information within tags), 
+and how to use CSS (for styling) and JavaScript (for interactivity) to bring your web pages to
+
+
+ </body>
+ </html>

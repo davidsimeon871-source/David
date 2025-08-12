@@ -1,0 +1,30 @@
+
+header {
+    background-color: #0a0a0a;
+    color: #fff;
+    padding: 11px 10px;
+    text-align: center;
+}
+
+body {
+    background-color: rgba(20, 225, 240, 0.952);
+    color: #0a0a0a;
+
+} 
+
+
+
+.bright {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s; 
+}
+
+
+.bright:hover {
+    background-color: #c4e9c4b0;
+}
